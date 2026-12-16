@@ -9,7 +9,7 @@ import org.hibernate.annotations.CreationTimestamp;
 import java.time.LocalDate;
 
 @Entity
-@Table(name = "patient_records") // Yahan apna naya table name daal do
+@Table(name = "patient_records") 
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
