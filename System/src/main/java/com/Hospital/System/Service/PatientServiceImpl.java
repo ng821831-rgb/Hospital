@@ -47,7 +47,7 @@ public class PatientServiceImpl implements PatientService {
     }
 
 
-    // 3. Search & View Patient By Patient ID
+    
     @Override
     public PatientDTO getPatientById(Long patientId) {
         if (!patientRepo.existsById(patientId)) {
@@ -57,7 +57,7 @@ public class PatientServiceImpl implements PatientService {
         return modelMapper.map(patient, PatientDTO.class);
     }
 
-    // 4. Update Permitted Information
+   
     @Override
     public PatientDTO updatePatient(Long patientId, PatientDTO updatedDTO) {
         if (!patientRepo.existsById(patientId)) {
